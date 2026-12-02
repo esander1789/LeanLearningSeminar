@@ -70,6 +70,8 @@ the equipment.
 
 
 - Two Millennium problems in one day: 
+	- Levent Alpöge, [Remarks on the proof of the Riemann Hypothesis](https://alpo.ge/remark.pdf), November 20, 2026. 
+	
 	- Peter Hall, [After months of controversy, AI finally solved the ‘real’ Navier-Stokes problem](https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/), Scientific American, November 20, 2026. 
 
 	- Joseph Howlett, [Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/), Scientific American, November 20, 2026.
