@@ -1,59 +1,3 @@
-**Lean Specific Readings**
-
-- Evelyn Sander, [Computer Assisted Proofs in the Mathematical Sciences](GMUCAPTalk.pdf), Lean Learning Seminar,  George Mason University, Fairfax, VA, August 26, 2026.  
-
-- Evelyn's lean codes:
-	- [0helloworld.lean](0helloworld.lean)
-	- [1basics.lean](1basics.lean)
-	- [2transitiveES.lean](2transitiveES.lean)
-	- [3setupproof.lean](3setupproof.lean)
-	- [4littleprimetheorem.lean](4littleprimetheorem.lean)
-	- [5irrationality.lean](5irrationality.lean)
-
-- Bartosz Furmanek's notes from September 16, 2026: 		
-	- [Bartosz_Naturals.lean](Bartosz_Naturals.lean)
-	- [Bartosz_proof.cpp](Bartosz_proof.cpp)
-	- [Bartosz_Properties.lean](Bartosz_Properties.lean)
-
-- Evelyn Sander, [Mathlib and Other Lean Contributions](Contributing_to_Formalization.pdf), October 7, 2026. 
-
-- [Instructions for Installing  Lean](https://lean-lang.org/install/)
-
-- [Web Based Lean](https://live.lean-lang.org) is an alternative to installing Lean
-
-- [Mathematics in Lean  Textbook](https://leanprover-community.github.io/mathematics_in_lean/)
- 
-- [Lean Game Server](https://adam.math.hhu.de)
-  
-<!-- -->
-
-- [Annals of Formalized  Math](https://afm.episciences.org/)
-
-- [Journal of Automated  Reasoning](https://link.springer.com/journal/10817)
-
-- [Interactive Theorem Proving  Conference](https://itp-conference.github.io/)
-
-- [Certified Programs and Proofs  Conference](https://sigplan.org/Conferences/CPP/)
-
-- [Conference on Intelligent Computer  Mathematics](https://cicm-conference.org/cicm.php)
-
-- [Theorem Proving in  Lean](https://leanprover.github.io/theorem_proving_in_lean4/)
-
-- [The Mechanics of Proof](https://hrmacbeth.github.io/math2001/index.html) (a textbook on proofs and Lean by Heather Macbeth)
-
-- [A List of Papers about Lean, Mathlib, and Formalized  Proofs](https://leanprover-community.github.io/papers.html)   (from the Lean Prover Community) 
-
-- [How to Find Theorems in Mathlib](https://leanprover-community.github.io/blog/posts/searching-for-theorems-in-mathlib/)
-
-- [Lean Prover  Community](https://leanprover-community.github.io/)  includes a lot of links to proved theorems
-
-- [leanprover.zulipchat.com](http://leanprover.zulipchat.com/),  in the #math channel is a discussion board on Lean
-
-- [How to contribute to mathlib](https://leanprover-community.github.io/contribute/index.html), there are high standards, a serious style guide, and a strict LLM
-  policy
-  
-- [The Leiden Declaration](https://leidendeclaration.ai) This is a declaration of best practices in AI usage that is critical for anyone who is considering using computers together with mathematics, especially any sort of AI. 
-
 **Relevant Popular Science Articles:**
 
 When I started keeping this section in spring 2026, it was out of interest for a sort of niche part 
@@ -116,3 +60,59 @@ New York Times, June 8, 2026.
  
 - Maxwell Zeff, [OpenAI and Google outdo the mathletes, but not each other](https://techcrunch.com/2025/07/21/openai-and-google-outdo-the-mathletes-but-not-each-other), TechCrunch, July 21, 2025.
  
+**Lean Specific Readings**
+
+- Evelyn Sander, [Computer Assisted Proofs in the Mathematical Sciences](GMUCAPTalk.pdf), Lean Learning Seminar,  George Mason University, Fairfax, VA, August 26, 2026.  
+
+- Evelyn's lean codes:
+	- [0helloworld.lean](0helloworld.lean)
+	- [1basics.lean](1basics.lean)
+	- [2transitiveES.lean](2transitiveES.lean)
+	- [3setupproof.lean](3setupproof.lean)
+	- [4littleprimetheorem.lean](4littleprimetheorem.lean)
+	- [5irrationality.lean](5irrationality.lean)
+
+- Bartosz Furmanek's notes from September 16, 2026: 		
+	- [Bartosz_Naturals.lean](Bartosz_Naturals.lean)
+	- [Bartosz_proof.cpp](Bartosz_proof.cpp)
+	- [Bartosz_Properties.lean](Bartosz_Properties.lean)
+
+- Evelyn Sander, [Mathlib and Other Lean Contributions](Contributing_to_Formalization.pdf), October 7, 2026. 
+
+- [Instructions for Installing  Lean](https://lean-lang.org/install/)
+
+- [Web Based Lean](https://live.lean-lang.org) is an alternative to installing Lean
+
+- [Mathematics in Lean  Textbook](https://leanprover-community.github.io/mathematics_in_lean/)
+ 
+- [Lean Game Server](https://adam.math.hhu.de)
+  
+<!-- -->
+
+- [Annals of Formalized  Math](https://afm.episciences.org/)
+
+- [Journal of Automated  Reasoning](https://link.springer.com/journal/10817)
+
+- [Interactive Theorem Proving  Conference](https://itp-conference.github.io/)
+
+- [Certified Programs and Proofs  Conference](https://sigplan.org/Conferences/CPP/)
+
+- [Conference on Intelligent Computer  Mathematics](https://cicm-conference.org/cicm.php)
+
+- [Theorem Proving in  Lean](https://leanprover.github.io/theorem_proving_in_lean4/)
+
+- [The Mechanics of Proof](https://hrmacbeth.github.io/math2001/index.html) (a textbook on proofs and Lean by Heather Macbeth)
+
+- [A List of Papers about Lean, Mathlib, and Formalized  Proofs](https://leanprover-community.github.io/papers.html)   (from the Lean Prover Community) 
+
+- [How to Find Theorems in Mathlib](https://leanprover-community.github.io/blog/posts/searching-for-theorems-in-mathlib/)
+
+- [Lean Prover  Community](https://leanprover-community.github.io/)  includes a lot of links to proved theorems
+
+- [leanprover.zulipchat.com](http://leanprover.zulipchat.com/),  in the #math channel is a discussion board on Lean
+
+- [How to contribute to mathlib](https://leanprover-community.github.io/contribute/index.html), there are high standards, a serious style guide, and a strict LLM
+  policy
+  
+- [The Leiden Declaration](https://leidendeclaration.ai) This is a declaration of best practices in AI usage that is critical for anyone who is considering using computers together with mathematics, especially any sort of AI. 
+
