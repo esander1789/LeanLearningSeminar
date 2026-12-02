@@ -61,14 +61,16 @@ of math that I was super excited about. Who knew that it would be such fortitous
 the whole world would get excited about it at the same time? Anyway, enjoy this little 
 history of how it all unfolded.
 
-At this point I believe that November 20, 2026 will be known as a day to remember. We have reached 
+- Zack Savitsky, [Inside the global effort to make sense of AI’s massive Riemann proof](https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof), Science, November 30, 2026. 
+
+- My note on November 20, 2026: At this point I believe that November 20, 2026 will be known as a day to remember. We have reached 
 the point where AI is to math like the telescope is to astronomy. Yes, you can decide to look at the stars 
 without a telescope, but if you want to be an astronomer, then you have no choice but to use 
 the equipment. 
 
 
 - Two Millennium problems in one day: 
-	- Peter Hall, [After months of controversy, AI finally solved the ‘real’ Navier-Stokes problem](https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/), November 20, 2026. 
+	- Peter Hall, [After months of controversy, AI finally solved the ‘real’ Navier-Stokes problem](https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/), Scientific American, November 20, 2026. 
 
 	- Joseph Howlett, [Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/), Scientific American, November 20, 2026.
 
